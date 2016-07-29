@@ -1,6 +1,5 @@
 
 ---
-
-                                          <strong>My first markdown  2016</strong>
+<strong>My first markdown  2016</strong>
 
 ---
