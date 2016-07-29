@@ -1,1 +1,1 @@
-- [ ] Welcome to the project wiki!
+- [ ] [Welcome to the project wiki!](http://url-to-link-to.com/)
